@@ -1,10 +1,10 @@
 # CEFNet: Coastal Ensemble Forecast Network
 
-CEFNet is a suite of deep learning models that turn public weather forecasts into 72-hour water-level forecasts at 122 NOAA tide gauges along the coasts of the contiguous United States. One model is trained for each of ten regional domains, with three random seeds per domain. Driving the 30 models with the 31-member GEFS ensemble gives 93 forecasts per gauge and cycle.
+CEFNet is a suite of deep learning models that turn public weather forecasts into ensemble water-level forecasts three days ahead at NOAA tide gauges across U.S. coastlines. One model is trained for each of ten regional domains, with three random seeds per domain. Driving the 30 models with the 31-member GEFS ensemble gives 93 forecasts per gauge and cycle.
 
 This repository holds the code used for the paper:
 
-> Shahabi, A. and Tahvildari, N. *Learned ensembles improve coastal flood guidance within the historical experience envelope.* Under review.
+> Shahabi, A. and Tahvildari, N. *Skillful ensemble forecasts of coastal flooding with deep learning.* Under review.
 
 Live forecasts: https://cefnet.com
 
