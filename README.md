@@ -6,6 +6,10 @@ This repository holds the code used for the paper:
 
 > Shahabi, A. and Tahvildari, N. *Skillful ensemble forecasts of coastal flooding with deep learning.* Under review.
 
+The model builds on our earlier deep learning model of coastal water levels:
+
+> Shahabi, A. and Tahvildari, N. (2024). A deep-learning model for rapid spatiotemporal prediction of coastal water levels. *Coastal Engineering*, 190, 104504. https://doi.org/10.1016/j.coastaleng.2024.104504
+
 Live forecasts: https://cefnet.com
 
 ## What is in this repository
